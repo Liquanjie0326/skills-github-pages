@@ -1,3 +1,2 @@
 ---
-title: Welcome to my blog!
----
+title: how IT classes change our moods
